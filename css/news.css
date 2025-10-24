@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Graduate&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Graduate', cursive;
+  font-weight: normal;
+  color: black;
+  margin: 0;
+  padding: 0;
+  text-align: justify;
+}
+
+/* Top navigation */
+.topnav {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5vw;
+  background-color: rgba(34, 86, 51, 1);
+}
+
+.logo {
+  margin-left: 1vw;
+  margin-right: 6vw;
+}
+
+.logo-png {
+  width: 10vw;
+}
+
+.topnav a {
+  color: white;
+  text-align: center;
+  padding: 0.97vw 1.1vw;
+  text-decoration: none;
+  font-size: 1.5vw;
+}
+
+.topnav a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+/* Hero image + title */
+.top_picture {
+  height: 30vw;
+  position: relative;
+  display: inline-block;
+}
+
+.forrest {
+  width: 100%;
+}
+
+.title {
+  color: white;
+  background-color: rgba(34, 86, 51, 1);
+  padding: 1vw;
+  position: absolute;
+  top: 50%;
+  font-size: 1.75vw;
+  padding-left:10vw;
+}
+
+/* articles styling */
+.article{
+  display:flex;
+  justify-content:center;
+  margin-left:15vw;
+  margin-right:15vw;
+}
+
+.article_image{
+  width:25vw;
+  margin-right:2vw;
+}
+
+.article-title{
+  font-size:1.75vw;
+}
+
+.date{
+  font-size:1vw;
+  margin-top:-1vw;
+}
+
+.text{
+  font-size:1.25vw;
+  margin-top:3vw;
+}
+
+/* Divider */
+hr {
+  background-color: rgba(211, 152, 99, 1);
+  width: 70vw;
+  height: 0.2vw;
+  border: none;
+}
+
+/* Footer */
+footer {
+  background-color: rgba(34, 86, 51, 1);
+  color: white;
+  margin-top: 5vw;
+  height: 15vw;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 2vw;
+  margin-right: 2vw;
+}
+
+.footer-logo {
+  height: 4vw;
+  margin-top: 2vw;
+}
+
+.copyright {
+  font-size: 1vw;
+  margin-top: 5vw;
+}
+
+.colum-title {
+  font-size: 1.75vw;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  font-family: "Aleo";
+}
+
+.space {
+  margin-top: 1.5vw;
+}
